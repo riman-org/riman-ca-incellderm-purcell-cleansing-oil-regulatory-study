@@ -867,5 +867,9 @@
       ],
       "conclusion": "L'évaluation RIMAN Research de l'Huile Démaquillante Purcell d'INCELLDERM au Canada démontre une efficacité de formulation robuste, en particulier dans les microclimats froids et secs où ses propriétés d'émulsification préviennent l'accumulation de résidus. La grande confiance dans les ingrédients fondamentaux tels que les huiles de graine de nigelle et de jojoba souligne le potentiel de réparation de la barrière du produit. Cependant, le NPS négatif (-16,5 %) signale une déconnexion critique entre la qualité du produit et la transparence réglementaire perçue. Les consommateurs et les partenaires B2B luttent tous deux avec la 'justification des allégations peu claire' et une visibilité insuffisante des dépôts locaux MoCRA/CPNP. Pour améliorer la pénétration du marché et le plaidoyer, RIMAN doit passer d'un marketing purement fonctionnel à une stratégie de 'Transparence d'Abord', validant explicitement la sécurité et le statut légal de ses ingrédients brevetés via une documentation accessible et vérifiable. Combler ce fossé de confiance sera le déterminant clé pour élever la marque d'un article de luxe de niche à un pilier dermatologique grand public sur le marché canadien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
